@@ -4,9 +4,12 @@ ASSIGNMENT N0. 03
 
 1. Cloud Computing
 Cloud computing means using computing services such as software, servers, and storage through the internet instead of relying only on your own computer.
+example .abc
 
 2. Version Control
 Version control is a system that records changes made to files over time so users can review earlier versions and track what has been updated.
+example .efg
 
 3. Cloud Storage
-Cloud storage means saving files on internet-based servers so they can be accessed from different devices whenever an internet connection is available.
+Cloud storage means saving files on internet-based servers so they can be accessed from different devices whenever an internet connection is available
+example .xyz
